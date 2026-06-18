@@ -3,9 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
     <title>Odin-Rock-Papper-Scissor</title>
 </head>
 <body>
+    <main>
+        <div id="header">
+            <h1>Rock-Paper-Scissors Game</h1>
+
+            <div id="bar-stat">
+                <p>Player <span id="player-score">0</span></p>
+                <p>VS</p>
+                <p><span id="computer-score">0</span> Computer</p>
+            </div>
+            <div id="healt-bar">
+                <div id="player-health-bar">
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                </div>
+                <div id="computer-health-bar">
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                    <div class="delimiter"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="info">
+            <h2>Rule</h2>
+            <ul>
+                <li>Can only play 5 rounds, draws do not count.</li>
+                <li>The player who reaches a score of 5 first will be declared the winner.</li>
+                <li>If the result is a draw, the score is not reduced.</li>
+            </ul>
+
+            <div id="round-info">
+                <h2>Round info :</h2>
+                <p>_____________</p>
+            </div>
+        </div>
+
+        <div id="choice">
+            <h2>Choice :</h2>
+
+            <div id="btn-container">
+            <button id="rock">✊ Rock</button>
+            <button id="paper">✋ Paper</button>
+            <button id="scissors">✌️ Scissors</button>
+        </div>
+        </div>
+        
+    </main>
+
+    <div id="modal" class="hidden">
+        <div id="game-modal">
+            <h2 id="modal-title">Game Over</h2>
+
+            <p id="modal-message"></p>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+
     <script src="./script.js"></script>
 </body>
 </html>
